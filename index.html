@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Study Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dashboard-shell">
+    <header>
+        <div class="brand-mark">
+            <div class="brand-logo">
+                <div class="brand-logo-inner">SD</div>
+            </div>
+            <div class="brand-text">
+                <h1>Study Dashboard</h1>
+                <span>• Daily Mastery</span>
+            </div>
+        </div>
+        <nav>
+            <a href="#" class="nav-active">Home</a>
+            <a href="#scheduler">Scheduler</a>
+            <a href="#brain">Brain Load</a>
+            <a href="#analytics">Analytics</a>
+        </nav>
+        <div class="user-pill">
+            <span class="user-status-dot"></span>
+            <span>Deep work mode • ON</span>
+        </div>
+    </header>
+
+    <main class="grid-layout">
+        <section class="col">
+            <section class="card">
+                <div class="card-header">
+                    <div>
+                        <div class="card-title">Today’s Study Dash</div>
+                        <div class="card-sub">Curated for your best cognitive state</div>
+                    </div>
+                    <div class="tag-pill">Day 07 • Streak Alive</div>
+                </div>
+                <div class="hero-main">
+                    <div class="hero-copy">
+                        <h2>
+                            Make <span class="hero-highlight">every minute</span><br>
+                            report back to your brain.
+                        </h2>
+                        <p>
+                            One royal dashboard to watch your tasks, attention, and stress
+                            in a single glance. Designed to feel like a premium cockpit for your brain.
+                        </p>
+                        <div class="hero-meta-row">
+                            <div class="hero-meta">
+                                <span class="hero-meta-label">Today’s completion</span>
+                                <span class="hero-meta-value">9 / 12 tasks</span>
+                                <div class="hero-meta-bar">
+                                    <span></span>
+                                </div>
+                            </div>
+                            <div class="hero-meta">
+                                <span class="hero-meta-label">Average focus</span>
+                                <span class="hero-meta-value">47 min / session</span>
+                                <div class="hero-meta-bar">
+                                    <span style="width:64%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <aside class="hero-focus">
+                        <div class="focus-header">Concentrate Timer</div>
+                        <div class="focus-time">
+                            <span>25:00</span>
+                            <span class="focus-badge">Deep Block</span>
+                        </div>
+                        <div class="focus-footer">
+                            <div>
+                                <div class="focus-label">Imaginary countdown • </div>
+                                <div class="focus-label">Treat this as a visual trigger to start.</div>
+                            </div>
+                            <div class="focus-pill">Start mentally ➝</div>
+                        </div>
+                        <div class="focus-ring">
+                            <div class="focus-dot"></div>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+
+            <section class="card" id="scheduler">
+                <div class="card-header">
+                    <div>
+                        <div class="card-title">Task Scheduler</div>
+                        <div class="card-sub">Plan your day in royal slots</div>
+                    </div>
+                    <div class="tag-pill">Today’s Layout</div>
+                </div>
+                <table class="task-table">
+                    <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Task</th>
+                        <th>Tag</th>
+                        <th>Done</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td class="task-time">06:30</td>
+                        <td class="task-label">Wake • Hydrate • 10 min walk</td>
+                        <td><span class="task-tag">mind priming</span></td>
+                        <td class="task-done"><input type="checkbox" checked></td>
+                    </tr>
+                    <tr>
+                        <td class="task-time">08:00</td>
+                        <td class="task-label">Maths • Problem set (DSA thinking)</td>
+                        <td><span class="task-tag">core study</span></td>
+                        <td class="task-done"><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td class="task-time">11:00</td>
+                        <td class="task-label">College Lecture • C / C++ notes</td>
+                        <td><span class="task-tag">lecture</span></td>
+                        <td class="task-done"><input type="checkbox" checked></td>
+                    </tr>
+                    <tr>
+                        <td class="task-time">15:30</td>
+                        <td class="task-label">Lab • Practice questions</td>
+                        <td><span class="task-tag">hands-on</span></td>
+                        <td class="task-done"><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td class="task-time">19:30</td>
+                        <td class="task-label">Revision • Flashcards • Summary</td>
+                        <td><span class="task-tag">revision</span></td>
+                        <td class="task-done"><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td class="task-time">22:00</td>
+                        <td class="task-label">Wind down • No screen • Plan tomorrow</td>
+                        <td><span class="task-tag">sleep prep</span></td>
+                        <td class="task-done"><input type="checkbox"></td>
+                    </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="card" id="brain">
+                <div class="card-header">
+                    <div>
+                        <div class="card-title">Brain Load Monitor</div>
+                        <div class="card-sub">Three levels: Low • Good • High</div>
+                    </div>
+                    <div class="tag-pill">Today’s Cognitive Weather</div>
+                </div>
+                <div class="brain-grid">
+                    <div class="brain-visual-wrapper">
+                        <div class="brain-shape">
+                            <div class="brain-lobe front"></div>
+                            <div class="brain-lobe mid"></div>
+                            <div class="brain-lobe back"></div>
+                            <div class="brain-pulse"></div>
+                        </div>
+                    </div>
+                    <div class="brain-summary">
+                        <h3>Stress Levels for Today</h3>
+                        <div class="pill-level">
+                            <span class="dot.good"></span>
+                            <span>Current: GOOD LOAD</span>
+                        </div>
+                        <div class="brain-legend">
+                            <div class="brain-legend-item">
+                                <span class="brain-legend-label">Low</span>
+                                <span class="brain-legend-value">
+                                    <span class="dot low"></span> Empty or lazy • under-challenged
+                                </span>
+                            </div>
+                            <div class="brain-legend-item">
+                                <span class="brain-legend-label">Good</span>
+                                <span class="brain-legend-value">
+                                    <span class="dot good"></span> Focused • stable • learning zone
+                                </span>
+                            </div>
+                            <div class="brain-legend-item">
+                                <span class="brain-legend-label">High</span>
+                                <span class="brain-legend-value">
+                                    <span class="dot high"></span> Overloaded • take a break
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="today-work">
+                            Today you have completed <strong>9 tasks</strong> and have
+                            <strong>3 remaining</strong>. Your brain is working in the
+                            <strong>“Good Stress”</strong> zone — perfect for growth.
+                            <div class="today-progress-bar">
+                                <span></span>
+                            </div>
+                        </div>
+
+                        <div class="consistency-wrapper">
+                            <div class="card-sub">Consistency Graph • Past 7 Days</div>
+                            <div class="consistency-bars">
+                                <div class="consistency-bar"><span style="height: 40%;"></span></div>
+                                <div class="consistency-bar"><span style="height: 70%;"></span></div>
+                                <div class="consistency-bar"><span style="height: 55%;"></span></div>
+                                <div class="consistency-bar"><span style="height: 88%;"></span></div>
+                                <div class="consistency-bar"><span style="height: 63%;"></span></div>
+                                <div class="consistency-bar"><span style="height: 95%;"></span></div>
+                                <div class="consistency-bar"><span style="height: 52%;"></span></div>
+                            </div>
+                            <div class="consistency-label">
+                                <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section class="col" id="analytics">
+            <section class="card">
+                <div class="card-header">
+                    <div>
+                        <div class="card-title">Time Usage • Today</div>
+                        <div class="card-sub">Pictorial pie of your apps & minutes</div>
+                    </div>
+                    <div class="tag-pill">Visual Snapshot</div>
+                </div>
+                <div class="pie-wrapper">
+                    <div class="pie">
+                        <div class="pie-center-label">
+                            100%<br>Time Tracked
+                        </div>
+                    </div>
+                    <div class="pie-legend">
+                        <div class="pie-item">
+                            <div class="pie-meta">
+                                <div class="pie-color study"></div>
+                                <div>
+                                    <div class="pie-label-main">Study Apps</div>
+                                    <div class="pie-label-sub">Notes, IDE, PDF reader</div>
+                                </div>
+                            </div>
+                            <div class="pie-duration">3h 10m</div>
+                        </div>
+                        <div class="pie-item">
+                            <div class="pie-meta">
+                                <div class="pie-color browser"></div>
+                                <div>
+                                    <div class="pie-label-main">Browser</div>
+                                    <div class="pie-label-sub">Docs, research, YouTube tutorials</div>
+                                </div>
+                            </div>
+                            <div class="pie-duration">2h 05m</div>
+                        </div>
+                        <div class="pie-item">
+                            <div class="pie-meta">
+                                <div class="pie-color entertain"></div>
+                                <div>
+                                    <div class="pie-label-main">Entertainment</div>
+                                    <div class="pie-label-sub">Reels, games, fun</div>
+                                </div>
+                            </div>
+                            <div class="pie-duration">1h 00m</div>
+                        </div>
+                        <div class="pie-item">
+                            <div class="pie-meta">
+                                <div class="pie-color misc"></div>
+                                <div>
+                                    <div class="pie-label-main">Others</div>
+                                    <div class="pie-label-sub">Chats, system, random</div>
+                                </div>
+                            </div>
+                            <div class="pie-duration">45m</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="essentials-list">
+                    <div class="essentials-item">
+                        <div class="essentials-dot"></div>
+                        <div>
+                            <strong>Clarity over guilt:</strong> See where time went instead of just feeling bad.
+                        </div>
+                    </div>
+                    <div class="essentials-item">
+                        <div class="essentials-dot"></div>
+                        <div>
+                            <strong>Visual balance:</strong> Study slice must always be the king of the circle.
+                        </div>
+                    </div>
+                    <div class="essentials-item">
+                        <div class="essentials-dot"></div>
+                        <div>
+                            <strong>Honest tracking:</strong> Even small distractions deserve a place in the chart.
+                        </div>
+                    </div>
+                    <div class="essentials-item">
+                        <div class="essentials-dot"></div>
+                        <div>
+                            <strong>Simple reflection:</strong> Ask one question daily: “Would I repeat this day?”
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+                </div>
+            </section>
+        </section>
+    </main>
+</div>
+</body>
+</html>
